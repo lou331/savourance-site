@@ -49,6 +49,8 @@ h2{font:400 26px/1.15 var(--serif);letter-spacing:-.01em;margin:0 0 8px}
 .foot nav{display:flex;gap:18px}
 .foot a{color:var(--muted)}
 .foot p{margin:0}
+.solo{max-width:720px;padding-top:12vh;padding-bottom:18vh}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .prose{max-width:720px;padding-top:28px;padding-bottom:56px}
 .prose h1{font-size:clamp(40px,6vw,56px)}
 .prose h2{margin-top:30px}
